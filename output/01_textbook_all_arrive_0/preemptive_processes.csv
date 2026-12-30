@@ -1,0 +1,6 @@
+﻿pid,arrival,burst,priority,final_priority,first_start,completion,turnaround,waiting,response,preempted,starved
+P1,0,10,3,3,6,16,16,6,6,0,0
+P2,0,1,1,1,0,1,1,0,0,0,0
+P3,0,2,4,4,16,18,18,16,16,0,0
+P4,0,1,5,5,18,19,19,18,18,0,0
+P5,0,5,2,2,1,6,6,1,1,0,0

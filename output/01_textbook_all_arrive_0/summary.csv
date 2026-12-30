@@ -1,0 +1,4 @@
+﻿# priority_rule=lower; tie_break=arrival; aging_interval=0; starvation_threshold=0
+algorithm,n,makespan,busy_time,idle_time,avg_waiting,avg_turnaround,avg_response,max_waiting,std_waiting,throughput,cpu_utilization,context_switches,preemptions,starved_count
+Non-preemptive,5,19,19,0,8.2000,12.0000,8.2000,18,7.4940,0.2632,100.0000,4,0,0
+Preemptive,5,19,19,0,8.2000,12.0000,8.2000,18,7.4940,0.2632,100.0000,4,0,0

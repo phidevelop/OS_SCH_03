@@ -1,0 +1,54 @@
+﻿step,time,event,pid,running_after,ready_queue_after,detail
+1,0,ARRIVE,H1,IDLE,H1(1),"burst=3, priority=1"
+2,0,DISPATCH,H1,H1,,"chọn priority=1, còn lại=3"
+3,1,ARRIVE,L,H1,L(9),"burst=3, priority=9"
+4,3,AGING,L,H1,L(8),priority 9 -> 8 (đã chờ 2)
+5,3,COMPLETE,H1,IDLE,L(8),hoàn thành tại t=3
+6,3,ARRIVE,H2,IDLE,H2(1) L(8),"burst=3, priority=1"
+7,3,DISPATCH,H2,H2,L(8),"chọn priority=1, còn lại=3"
+8,5,AGING,L,H2,L(7),priority 8 -> 7 (đã chờ 4)
+9,6,COMPLETE,H2,IDLE,L(7),hoàn thành tại t=6
+10,6,ARRIVE,H3,IDLE,H3(1) L(7),"burst=3, priority=1"
+11,6,DISPATCH,H3,H3,L(7),"chọn priority=1, còn lại=3"
+12,7,AGING,L,H3,L(6),priority 7 -> 6 (đã chờ 6)
+13,9,AGING,L,H3,L(5),priority 6 -> 5 (đã chờ 8)
+14,9,COMPLETE,H3,IDLE,L(5),hoàn thành tại t=9
+15,9,ARRIVE,H4,IDLE,H4(1) L(5),"burst=3, priority=1"
+16,9,DISPATCH,H4,H4,L(5),"chọn priority=1, còn lại=3"
+17,11,AGING,L,H4,L(4),priority 5 -> 4 (đã chờ 10)
+18,12,COMPLETE,H4,IDLE,L(4),hoàn thành tại t=12
+19,12,ARRIVE,H5,IDLE,H5(1) L(4),"burst=3, priority=1"
+20,12,DISPATCH,H5,H5,L(4),"chọn priority=1, còn lại=3"
+21,13,AGING,L,H5,L(3),priority 4 -> 3 (đã chờ 12)
+22,15,AGING,L,H5,L(2),priority 3 -> 2 (đã chờ 14)
+23,15,COMPLETE,H5,IDLE,L(2),hoàn thành tại t=15
+24,15,ARRIVE,H6,IDLE,H6(1) L(2),"burst=3, priority=1"
+25,15,DISPATCH,H6,H6,L(2),"chọn priority=1, còn lại=3"
+26,17,AGING,L,H6,L(1),priority 2 -> 1 (đã chờ 16)
+27,18,COMPLETE,H6,IDLE,L(1),hoàn thành tại t=18
+28,18,ARRIVE,H7,IDLE,L(1) H7(1),"burst=3, priority=1"
+29,18,DISPATCH,L,L,H7(1),"chọn priority=1, còn lại=3"
+30,20,AGING,H7,L,H7(0),priority 1 -> 0 (đã chờ 2)
+31,21,COMPLETE,L,IDLE,H7(0),hoàn thành tại t=21
+32,21,ARRIVE,H8,IDLE,H7(0) H8(1),"burst=3, priority=1"
+33,21,DISPATCH,H7,H7,H8(1),"chọn priority=0, còn lại=3"
+34,23,AGING,H8,H7,H8(0),priority 1 -> 0 (đã chờ 2)
+35,24,COMPLETE,H7,IDLE,H8(0),hoàn thành tại t=24
+36,24,ARRIVE,H9,IDLE,H8(0) H9(1),"burst=3, priority=1"
+37,24,DISPATCH,H8,H8,H9(1),"chọn priority=0, còn lại=3"
+38,26,AGING,H9,H8,H9(0),priority 1 -> 0 (đã chờ 2)
+39,27,COMPLETE,H8,IDLE,H9(0),hoàn thành tại t=27
+40,27,ARRIVE,H10,IDLE,H9(0) H10(1),"burst=3, priority=1"
+41,27,DISPATCH,H9,H9,H10(1),"chọn priority=0, còn lại=3"
+42,29,AGING,H10,H9,H10(0),priority 1 -> 0 (đã chờ 2)
+43,30,COMPLETE,H9,IDLE,H10(0),hoàn thành tại t=30
+44,30,ARRIVE,H11,IDLE,H10(0) H11(1),"burst=3, priority=1"
+45,30,DISPATCH,H10,H10,H11(1),"chọn priority=0, còn lại=3"
+46,32,AGING,H11,H10,H11(0),priority 1 -> 0 (đã chờ 2)
+47,33,COMPLETE,H10,IDLE,H11(0),hoàn thành tại t=33
+48,33,ARRIVE,H12,IDLE,H11(0) H12(1),"burst=3, priority=1"
+49,33,DISPATCH,H11,H11,H12(1),"chọn priority=0, còn lại=3"
+50,35,AGING,H12,H11,H12(0),priority 1 -> 0 (đã chờ 2)
+51,36,COMPLETE,H11,IDLE,H12(0),hoàn thành tại t=36
+52,36,DISPATCH,H12,H12,,"chọn priority=0, còn lại=3"
+53,39,COMPLETE,H12,IDLE,,hoàn thành tại t=39

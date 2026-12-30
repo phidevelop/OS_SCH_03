@@ -1,0 +1,35 @@
+test_tc20_valid_sample_loads (test_csv_io.TestCsvInput.test_tc20_valid_sample_loads) ... ok
+test_tc21_settings_in_comments (test_csv_io.TestCsvInput.test_tc21_settings_in_comments) ... ok
+test_tc22_empty_file (test_csv_io.TestCsvInput.test_tc22_empty_file) ... ok
+test_tc23_missing_column (test_csv_io.TestCsvInput.test_tc23_missing_column) ... ok
+test_tc24_invalid_values_report_every_line (test_csv_io.TestCsvInput.test_tc24_invalid_values_report_every_line) ... ok
+test_tc25_header_only (test_csv_io.TestCsvInput.test_tc25_header_only) ... ok
+test_tc26_bad_settings (test_csv_io.TestCsvInput.test_tc26_bad_settings) ... ok
+test_tc27_header_case_and_column_order (test_csv_io.TestCsvInput.test_tc27_header_case_and_column_order) ... ok
+test_tc28_reserved_pid (test_csv_io.TestCsvInput.test_tc28_reserved_pid) ... ok
+test_tc29_save_and_reload_roundtrip (test_csv_io.TestCsvOutput.test_tc29_save_and_reload_roundtrip) ... ok
+test_tc30_export_writes_all_files (test_csv_io.TestCsvOutput.test_tc30_export_writes_all_files) ... ok
+test_tc16_random_matches_tick_oracle (test_scheduler.TestInvariantsAgainstTickOracle.test_tc16_random_matches_tick_oracle) ... ok
+test_tc17_compare_returns_both_variants (test_scheduler.TestInvariantsAgainstTickOracle.test_tc17_compare_returns_both_variants) ... ok
+test_tc01_textbook_nonpreemptive (test_scheduler.TestOracleCases.test_tc01_textbook_nonpreemptive) ... ok
+test_tc02_textbook_preemptive_equals_nonpreemptive_when_all_arrive_at_0 (test_scheduler.TestOracleCases.test_tc02_textbook_preemptive_equals_nonpreemptive_when_all_arrive_at_0) ... ok
+test_tc03_mixed_nonpreemptive (test_scheduler.TestOracleCases.test_tc03_mixed_nonpreemptive) ... ok
+test_tc04_mixed_preemptive (test_scheduler.TestOracleCases.test_tc04_mixed_preemptive) ... ok
+test_tc05_equal_priority_does_not_preempt (test_scheduler.TestOracleCases.test_tc05_equal_priority_does_not_preempt) ... ok
+test_tc06_tie_break_arrival_vs_pid (test_scheduler.TestOracleCases.test_tc06_tie_break_arrival_vs_pid) ... ok
+test_tc07_same_arrival_same_priority_uses_input_order (test_scheduler.TestOracleCases.test_tc07_same_arrival_same_priority_uses_input_order) ... ok
+test_tc08_idle_gap (test_scheduler.TestOracleCases.test_tc08_idle_gap) ... ok
+test_tc09_single_process (test_scheduler.TestOracleCases.test_tc09_single_process) ... ok
+test_tc10_empty_input (test_scheduler.TestOracleCases.test_tc10_empty_input) ... ok
+test_tc11_higher_number_rule_mirrors_lower (test_scheduler.TestOracleCases.test_tc11_higher_number_rule_mirrors_lower) ... ok
+test_tc12_arrival_at_completion_time (test_scheduler.TestOracleCases.test_tc12_arrival_at_completion_time) ... ok
+test_tc13_starvation_without_aging (test_scheduler.TestStarvationAndAging.test_tc13_starvation_without_aging) ... ok
+test_tc14_aging_prevents_starvation (test_scheduler.TestStarvationAndAging.test_tc14_aging_prevents_starvation) ... ok
+test_tc15_aging_can_trigger_preemption (test_scheduler.TestStarvationAndAging.test_tc15_aging_can_trigger_preemption) ... ok
+test_tc18_stress_large_input (test_scheduler.TestStress.test_tc18_stress_large_input) ... ok
+test_tc19_stress_same_arrival_burst (test_scheduler.TestStress.test_tc19_stress_same_arrival_burst) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 6.019s
+
+OK

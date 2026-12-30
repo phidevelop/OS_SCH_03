@@ -1,0 +1,7 @@
+# priority_rule=higher
+pid,arrival,burst,priority
+P1,0,8,3
+P2,1,4,9
+P3,2,9,2
+P4,3,5,7
+P5,4,2,9

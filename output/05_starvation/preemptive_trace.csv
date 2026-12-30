@@ -1,0 +1,40 @@
+﻿step,time,event,pid,running_after,ready_queue_after,detail
+1,0,ARRIVE,H1,IDLE,H1(1),"burst=3, priority=1"
+2,0,DISPATCH,H1,H1,,"chọn priority=1, còn lại=3"
+3,1,ARRIVE,L,H1,L(9),"burst=3, priority=9"
+4,3,COMPLETE,H1,IDLE,L(9),hoàn thành tại t=3
+5,3,ARRIVE,H2,IDLE,H2(1) L(9),"burst=3, priority=1"
+6,3,DISPATCH,H2,H2,L(9),"chọn priority=1, còn lại=3"
+7,6,COMPLETE,H2,IDLE,L(9),hoàn thành tại t=6
+8,6,ARRIVE,H3,IDLE,H3(1) L(9),"burst=3, priority=1"
+9,6,DISPATCH,H3,H3,L(9),"chọn priority=1, còn lại=3"
+10,9,COMPLETE,H3,IDLE,L(9),hoàn thành tại t=9
+11,9,ARRIVE,H4,IDLE,H4(1) L(9),"burst=3, priority=1"
+12,9,DISPATCH,H4,H4,L(9),"chọn priority=1, còn lại=3"
+13,12,COMPLETE,H4,IDLE,L(9),hoàn thành tại t=12
+14,12,ARRIVE,H5,IDLE,H5(1) L(9),"burst=3, priority=1"
+15,12,DISPATCH,H5,H5,L(9),"chọn priority=1, còn lại=3"
+16,15,COMPLETE,H5,IDLE,L(9),hoàn thành tại t=15
+17,15,ARRIVE,H6,IDLE,H6(1) L(9),"burst=3, priority=1"
+18,15,DISPATCH,H6,H6,L(9),"chọn priority=1, còn lại=3"
+19,18,COMPLETE,H6,IDLE,L(9),hoàn thành tại t=18
+20,18,ARRIVE,H7,IDLE,H7(1) L(9),"burst=3, priority=1"
+21,18,DISPATCH,H7,H7,L(9),"chọn priority=1, còn lại=3"
+22,21,COMPLETE,H7,IDLE,L(9),hoàn thành tại t=21
+23,21,ARRIVE,H8,IDLE,H8(1) L(9),"burst=3, priority=1"
+24,21,DISPATCH,H8,H8,L(9),"chọn priority=1, còn lại=3"
+25,24,COMPLETE,H8,IDLE,L(9),hoàn thành tại t=24
+26,24,ARRIVE,H9,IDLE,H9(1) L(9),"burst=3, priority=1"
+27,24,DISPATCH,H9,H9,L(9),"chọn priority=1, còn lại=3"
+28,27,COMPLETE,H9,IDLE,L(9),hoàn thành tại t=27
+29,27,ARRIVE,H10,IDLE,H10(1) L(9),"burst=3, priority=1"
+30,27,DISPATCH,H10,H10,L(9),"chọn priority=1, còn lại=3"
+31,30,COMPLETE,H10,IDLE,L(9),hoàn thành tại t=30
+32,30,ARRIVE,H11,IDLE,H11(1) L(9),"burst=3, priority=1"
+33,30,DISPATCH,H11,H11,L(9),"chọn priority=1, còn lại=3"
+34,33,COMPLETE,H11,IDLE,L(9),hoàn thành tại t=33
+35,33,ARRIVE,H12,IDLE,H12(1) L(9),"burst=3, priority=1"
+36,33,DISPATCH,H12,H12,L(9),"chọn priority=1, còn lại=3"
+37,36,COMPLETE,H12,IDLE,L(9),hoàn thành tại t=36
+38,36,DISPATCH,L,L,,"chọn priority=9, còn lại=3"
+39,39,COMPLETE,L,IDLE,,hoàn thành tại t=39

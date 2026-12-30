@@ -1,0 +1,18 @@
+﻿step,time,event,pid,running_after,ready_queue_after,detail
+1,0,ARRIVE,P1,IDLE,P1(2),"burst=4, priority=2"
+2,0,ARRIVE,P5,IDLE,P1(2) P5(2),"burst=1, priority=2"
+3,0,DISPATCH,P1,P1,P5(2),"chọn priority=2, còn lại=4"
+4,1,ARRIVE,P2,P1,P2(1) P5(2),"burst=3, priority=1"
+5,1,ARRIVE,P3,P1,P2(1) P3(1) P5(2),"burst=2, priority=1"
+6,1,PREEMPT,P1,IDLE,P2(1) P3(1) P1(2) P5(2),"P2(priority=1) ưu tiên hơn P1(priority=2), còn lại=3"
+7,1,DISPATCH,P2,P2,P3(1) P1(2) P5(2),"chọn priority=1, còn lại=3"
+8,2,ARRIVE,P4,P2,P3(1) P4(1) P1(2) P5(2),"burst=2, priority=1"
+9,4,COMPLETE,P2,IDLE,P3(1) P4(1) P1(2) P5(2),hoàn thành tại t=4
+10,4,DISPATCH,P3,P3,P4(1) P1(2) P5(2),"chọn priority=1, còn lại=2"
+11,6,COMPLETE,P3,IDLE,P4(1) P1(2) P5(2),hoàn thành tại t=6
+12,6,DISPATCH,P4,P4,P1(2) P5(2),"chọn priority=1, còn lại=2"
+13,8,COMPLETE,P4,IDLE,P1(2) P5(2),hoàn thành tại t=8
+14,8,DISPATCH,P1,P1,P5(2),"chọn priority=2, còn lại=3"
+15,11,COMPLETE,P1,IDLE,P5(2),hoàn thành tại t=11
+16,11,DISPATCH,P5,P5,,"chọn priority=2, còn lại=1"
+17,12,COMPLETE,P5,IDLE,,hoàn thành tại t=12
